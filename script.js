@@ -26,8 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 const ACCESS_API =
-"https://script.google.com/macros/s/AKfycbxQUBT0-bxmohi3x4jpnlnDRddf2-ypyM9m94VtGFrXfROLlut9u0S5Z2j8fK3jhoZ7XA/exec";
-
+    "https://script.google.com/macros/s/AKfycbw1fOJUWt8A33wbIWp06InQ7vdftXjUuoGtJgKRaVJnZdRlP1uh-pk12azAdQ5GjV_NPA/exec";
 function verifyCode() {
 
     const input = document.getElementById("access-code");
